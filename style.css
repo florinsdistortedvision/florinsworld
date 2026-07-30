@@ -1,214 +1,257 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
-
-html {
-    background: var(--background);
-    font-family: "Inter", sans-serif;
-}
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
 
 :root {
-    --background-light: #f5f5f7;
-    --accent-light: #d6e9ff;
-    --text-accent-light: #3584e4;
-    --text-color-light: black;
-    --invert-filter-light: none;
+    --background-light: #FAFAFA;
+    --light-default: black;
+    --light-default-invert: white;
+    --light-accent-fill: #F6F6F6;
+    --light-accent-border: #EBEBEB;
+    --light-invert: none;
 
-    --background-dark: #0a0a08;
-    --accent-dark: #291600;
-    --text-accent-dark: #663e0e;
-    --text-color-dark: white;
-    --invert-filter-dark: invert(1);
+    --background-dark: #242424;
+    --dark-default: white;
+    --dark-default-invert: black;
+    --dark-accent-fill: #424242;
+    --dark-accent-border: #BDBDBD;
+    --dark-invert: invert(1);
 }
 
-@media (prefers-color-scheme: light) {
-    :root {
-        --background: var(--background-light);
-        --accent: var(--accent-light);
-        --text-accent: var(--text-accent-light);
-        --text-color: var(--text-color-light);
-        --invert-filter: var(--invert-filter-light);
-    }
+:root.light-theme {
+    --background: var(--background-light);
+    --default: var(--light-default);
+    --default-invert: var(--light-default-invert);
+    --accent-fill: var(--light-accent-fill);
+    --accent-border: var(--light-accent-border);
+    --invert: var(--light-invert);
 }
 
-@media (prefers-color-scheme: dark) {
-    :root {
-        --background: var(--background-dark);
-        --accent: var(--accent-dark);
-        --text-accent: var(--text-accent-dark);
-        --text-color: var(--text-color-dark);
-        --invert-filter: var(--invert-filter-dark);
-    }
+:root.dark-theme {
+    --background: var(--background-dark);
+    --default: var(--dark-default);
+    --default-invert: var(--dark-default-invert);
+    --accent-fill: var(--dark-accent-fill);
+    --accent-border: var(--dark-accent-border);
+    --invert: var(--dark-invert);
+}
+
+
+html,
+body {
+    min-height: 95vh;
+    max-height: 100vh;
+    margin: 0;
+    color: var(--default);
+}
+
+html {
+    font-family: "Noto Sans", sans-serif;
+    padding: 24px;
+    background-color: var(--background);
+    box-sizing: border-box;
+    transition: .4s;
 }
 
 body {
-    padding: 0;
-    margin: 0;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    transition: all 250ms ease;
+}
 
-    & img {
-        user-select: none;
-    }
+.fwLogo {
+    filter: var(--invert);
+    height: 34px;
+    width: 34px;
+}
 
-    & .can-invert {
-        filter: var(--invert-filter);
+.topSection {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    user-select: none;
+}
+
+.topSectionSeparator {
+    width: 1px;
+    height: 34px;
+    background: var(--default);
+}
+
+.fwLogoText {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.fwGithub {
+    height: 16px;
+    width: 16px;
+    transition: all 250ms ease;
+    margin-left: auto;
+    cursor: default;
+    filter: var(--invert);
+
+    &:hover {
+        opacity: 0.5;
     }
 }
 
-.header {
-    width: 100%;
-    height: 200px;
-    background: linear-gradient(
-        to bottom,
-        transparent 0%,
-        var(--accent) 50%,
-        transparent 100%
-    );
+.fwThemeToggle {
     position: relative;
+    display: inline-block;
+    width: 36px;
+    border-radius: 16px;
+    height: 16px;
+    border: 1px solid var(--default);
 
-    & img {
-        position: absolute;
-        width: 700px;
-        transform: translateX(-16%) translateY(-62%);
+    & input {
+        opacity: 0;
+        width: 0;
+        height: 0;
+
+        &:focus {
+            box-shadow: none;
+        }
     }
 
-    & p {
+}
+
+.slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: transparent;
+    transition: .4s;
+
+    &::before {
         position: absolute;
-        margin-left: 50%;
-        transform: translateX(-50%);
-        font-weight: 900;
-        font-size: 64px;
-        text-wrap: nowrap;
-        color: var(--text-color);
+        border-radius: 50%;
+        content: "";
+        height: 8px;
+        width: 8px;
+        left: 4px;
+        bottom: 4px;
+        background-color: var(--default);
+        transition: .4s;
     }
 }
 
-.content {
-    margin-top: 80px;
-    position: relative;
+input:checked+.slider {
+    border-radius: 16px;
+    background-color: var(--default);
+
+    &:before {
+        transform: translateX(20px);
+        background-color: var(--default-invert);
+    }
+}
+
+.contentSection {
     display: flex;
     flex-wrap: wrap;
+    user-select: none;
+    gap: 80px;
+    align-items: center;
 
-    & .content-section {
-        width: 220px;
-        margin-left: 8%;
 
-        & h2 {
-            text-decoration: underline;
-            font-size: 20px;
-            color: var(--text-color);
-        }
+    & .contentSectionLeftContainer {
+        width: 430px;
+        margin: auto;
 
-        & .content-section-info {
-            font-size: 14px;
-            color: var(--text-color);
-        }
+        & .horaPlayerBanner {
+            background-color: var(--accent-fill);
+            border: 1px solid var(--accent-border);
+            border-radius: 12px;
+            padding: 12px;
+            height: 80px;
+            margin: 0 0 42px 0;
 
-        & h3 {
-            margin-bottom: 0;
-            color: var(--text-color);
-        }
-
-        & .content-section-icon-links {
             display: flex;
-            flex-wrap: wrap;
+            gap: 28px;
+            align-items: center;
 
-            & button {
-                appearance: none;
-                background: none;
-                border: none;
-                display: flex;
-                gap: 10px;
-                align-items: center;
-                margin-right: auto;
-                width: 100px;
-                transition: all 250ms ease;
-                padding: 0;
-                color: var(--text-color);
+            & .horaLogoContainer {
+                font-weight: 300;
+                font-size: 64px;
+                margin-left: 20px;
+            }
 
-                &[can-hover="true"]:hover {
-                    color: var(--text-accent);
-                    cursor: pointer;
+            & .horaPlayerBannerText {
+                & p {
+                    padding: 4px;
+                    margin: 0;
+                    font-size: 14px;
                 }
 
+                & .horaHeader {
+                    font-size: 20px;
+                    font-weight: 500;
+                }
+
+                & .horaSubtitle {
+                    font-weight: 500;
+                }
+            }
+        }
+
+        & .builtWithHeader {
+            font-weight: 500;
+            font-size: 20px;
+            margin-top: 40px;
+        }
+
+        & .builtSection {
+            display: flex;
+
+            & .builtSectionContainer {
+                margin-right: auto;
+                display: flex;
+                gap: 12px;
+                align-items: center;
+                width: 150px;
+
                 & img {
-                    width: 16px;
-                    height: 16px;
+                    width: 24px;
+                    height: 24px;
+                }
+
+                & p {
+                    font-size: 14px;
                 }
             }
         }
     }
+}
 
-    & .hora-screenshot {
-        margin-left: auto;
-        margin-right: auto;
-        width: 52%;
-        height: 52%;
-        margin-top: -50px;
+.horaShowcaseImage {
+    width: 42%;
+    margin: auto;
+    transition: .4s;
+}
+
+.bottomSection {
+    font-size: 14px;
+    opacity: 0.6;
+    margin-left: auto;
+    user-select: none;
+}
+
+@media screen and (max-width: 925px) {
+    .topSection {
+        margin-bottom: 40px;
+    }
+
+    .horaShowcaseImage {
+        width: 100%;
     }
 }
 
-.footer {
-    margin-left: 8%;
-
-    & p {
-        margin: 0;
-        color: var(--text-color);
-        font-size: 14px;
-    }
-}
-
-@media screen and (max-width: 1390px) {
-    .content {
-        & .content-section {
-            margin-left: 4%;
-        }
-    }
-}
-
-@media screen and (max-width: 1100px) {
-    .content {
-        & .content-section {
-            margin-left: 2%;
-        }
-    }
-}
-
-@media screen and (max-width: 1000px) {
-    .content {
-        & .content-section {
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        & .hora-screenshot {
-            width: 100%;
-            height: 100%;
-            margin-top: 20px;
-            margin-bottom: 20px;
-        }
-    }
-}
-
-@media screen and (max-width: 550px) {
-    .header p {
-        font-size: 40px;
-        transform: translate(-50%, 50%);
+@media screen and (max-width: 500px) {
+    .contentSectionLeftContainer {
+        width: fit-content !important;
     }
 
-    .header img {
-        width: 500px;
-    }
-}
-
-@media screen and (max-width: 450px) {
-    .content {
-        margin-top: -40px;
-    }
-
-    .header p {
-        font-size: 30px;
-        transform: translate(-50%, 50%);
-    }
-
-    .header img {
-        width: 300px;
+    .topSection {
+        gap: 20px;
     }
 }
