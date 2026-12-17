@@ -4,110 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./css/style.css">
     <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-    <title>florin's world</title>
+    <title>florin's world software</title>
 </head>
 
-<body>
-    <div class="topSection">
-        <img draggable="false" class="fwLogo" src="./assets/fw-logo.svg" />
-        <div class="topSectionSeparator"></div>
-        <div class="fwLogoText">florin's world</div>
+<body page="home">
+    <script src="./js/components.js"></script>
 
-        <a draggable="false" title="GitHub" class="fwGithub" href="https://github.com/florinsdistortedvision">
-            <img src="./assets/github-logo.svg">
-        </a>
+    <div class="content">
+        <div class="left">
+            <img src="./assets/hora-logo.svg" draggable="false" />
 
+            <p class="header"><small>new:</small> hora player</p>
+            <p class="subheader">explore, organize, and rediscover your ever-growing library in a modern, offline music
+                player designed
+                for windows 11.
+            </p>
 
-        <label id="fwThemeToggle" class="fwThemeToggle" title="Toggle Theme">
-            <input id="fwThemeToggleCheckbox" type="checkbox">
-            <span class="slider"></span>
-        </label>
-    </div>
-
-    <div class="contentSection">
-        <div class="contentSectionLeftContainer">
-            <div class="horaPlayerBanner">
-                <div class="horaLogoContainer">
-                    <img draggable="false" class="horaLogo" src="./assets/hora-logo.svg">
-                </div>
-
-                <div class="horaPlayerBannerText">
-                    <p class="horaHeader">Hora Player</p>
-                    <p>Simple. Easy. Fun</p>
-                    <p class="horaSubtitle">IN DEVELOPMENT</p>
-                </div>
-            </div>
-
-            <p style="font-size: 14px;">Hora Player is an offline music player that follows the Windows 11 design
-                principles, with support for
-                offline synced lyrics and music library.</p>
-
-            <p class="builtWithHeader">Built with</p>
-
-            <div class="builtSection">
-                <div class="builtSectionContainer">
-                    <img draggable="false" class="builtLogo" src="./assets/winui-logo.svg">
-                    <p>WinUI 3</p>
-                </div>
-
-                <div class="builtSectionContainer">
-                    <img draggable="false" class="builtLogo" src="./assets/c_sharp-logo.svg">
-                    <p>C#</p>
-                </div>
-            </div>
-
-            <div class="builtSection">
-                <div class="builtSectionContainer">
-                    <img draggable="false" class="builtLogo" src="./assets/visual-studio-logo.svg">
-                    <p>Visual Studio</p>
-                </div>
-
-                <div class="builtSectionContainer">
-                    <img draggable="false" class="builtLogo" src="./assets/windows-11-logo.svg">
-                    <p>Windows 11</p>
-                </div>
-            </div>
+            <button onclick="location.href='../products/hora.html'">discover hora ↗</button>
         </div>
 
-        <img draggable="false" loading="lazy" id="horaShowcaseImage" class="horaShowcaseImage"
-            src="./assets/hora-showcase_light.png">
-    </div>
-
-    <div class="bottomSection">
-        <p>© florinsdistortedvision 2026</p>
+        <div class="right">
+            <picture>
+                <source srcset="./assets/hora-showcase_dark.png" media="(prefers-color-scheme: dark)">
+                <img src="./assets/hora-showcase_light.png" draggable="false" />
+            </picture>
+        </div>
     </div>
 </body>
-
-<script>
-    function horaColorScheme() {
-        const dark = fwThemeToggleCheckbox.checked;
-
-        document.documentElement.classList.toggle("dark-theme", dark);
-        document.documentElement.classList.toggle("light-theme", !dark);
-
-        horaShowcaseImage.style.opacity = 0;
-
-        setTimeout(() => {
-            horaShowcaseImage.src = dark
-                ? "./assets/hora-showcase_dark.png"
-                : "./assets/hora-showcase_light.png";
-
-            horaShowcaseImage.style.opacity = 1;
-        }, 250);
-
-        localStorage.setItem("theme", dark ? "dark" : "light");
-    }
-
-    window.addEventListener("DOMContentLoaded", () => {
-        fwThemeToggleCheckbox.checked =
-            localStorage.getItem("theme") === "dark";
-
-        horaColorScheme();
-    });
-
-    fwThemeToggleCheckbox.addEventListener("change", horaColorScheme);
-</script>
 
 </html>

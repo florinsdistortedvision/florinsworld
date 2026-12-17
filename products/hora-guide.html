@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Hora Player User Guide — learn how to import local music, use Doina Mode, manage playlists, customize audio settings, and back up your library on Windows 11.">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="./css/guide.css">
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <title>Hora Player User Guide — florin's world software</title>
+</head>
+
+<body page="hora-guide">
+    <script src="../js/components.js"></script>
+
+    <main class="guide-shell">
+        <header class="guide-hero">
+            <div class="guide-hero-main">
+                <a class="guide-back-link" href="./hora.html">← Hora Player</a>
+                <div class="guide-title-row">
+                    <img draggable="false" class="guide-logo" src="../assets/hora-logo.svg" alt="Hora Player logo" />
+                    <div>
+                        <small class="guide-kicker">User Guide · Windows 11</small>
+                        <h1>Hora Player User Guide</h1>
+                    </div>
+                </div>
+            </div>
+
+            <div class="guide-search-wrap">
+                <label class="visually-hidden" for="guideSearchInput">Search the Hora Player User Guide</label>
+                <input id="guideSearchInput" type="search" placeholder="Search guide..." autocomplete="off" />
+                <button type="button" id="guideSearchClear" class="guide-search-clear" hidden
+                    aria-label="Clear search">×</button>
+            </div>
+        </header>
+
+        <div class="guide-layout">
+            <aside class="guide-sidebar" aria-label="User Guide Contents">
+                <button type="button" class="guide-toc-mobile-toggle" id="tocMobileToggle" aria-expanded="false">
+                    <span>Table of Contents</span>
+                    <span id="tocMobileCurrent">Welcome</span>
+                </button>
+
+                <nav class="guide-toc" id="guideToc">
+                    <p class="toc-heading">Table of Contents</p>
+                    <ul class="toc-list" id="tocList">
+                        <li><button type="button" class="toc-link" data-cat="welcome"
+                                aria-current="page">Welcome</button></li>
+                        <li><button type="button" class="toc-link" data-cat="install">Install Hora Player</button></li>
+                        <li><button type="button" class="toc-link" data-cat="import">Get and import music</button></li>
+                        <li><button type="button" class="toc-link" data-cat="interface">Tour Hora Player
+                                interface</button></li>
+                        <li><button type="button" class="toc-link" data-cat="doina">Doina Mode</button></li>
+                        <li><button type="button" class="toc-link" data-cat="playlists">Playlists</button></li>
+                        <li><button type="button" class="toc-link" data-cat="library">Manage your library</button></li>
+                        <li><button type="button" class="toc-link" data-cat="shortcuts">Keyboard shortcuts</button></li>
+                        <li><button type="button" class="toc-link" data-cat="settings">Change Hora Player
+                                settings</button></li>
+                        <li><button type="button" class="toc-link" data-cat="windows">Windows integration</button></li>
+                        <li><button type="button" class="toc-link" data-cat="backups">Data, storage, and
+                                backups</button></li>
+                        <li><button type="button" class="toc-link" data-cat="troubleshooting">Troubleshooting &amp;
+                                FAQ</button></li>
+                        <li><button type="button" class="toc-link" data-cat="help">Getting help</button></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <section class="guide-article-pane" aria-live="polite">
+                <div class="guide-search-results" id="guideSearchResults" hidden>
+                    <div class="search-results-header">
+                        <h2 id="searchResultsHeading">Search results</h2>
+                        <button type="button" class="text-btn" id="exitSearchBtn">Back to guide</button>
+                    </div>
+                    <div id="searchResultsList" class="search-results-list"></div>
+                </div>
+
+                <!-- 1. Welcome -->
+                <article class="guide-category" data-category="welcome">
+                    <header class="article-header">
+                        <small>01 / Overview</small>
+                        <h2>Welcome</h2>
+                    </header>
+
+                    <p class="lead">Thank you for choosing Hora Player. Enjoy your personal music collection, manage
+                        playlists, explore your library, and follow lyrics in Doina Mode. Hora Player is designed for
+                        music stored on your Windows device; it does not provide a streaming music catalogue.</p>
+
+                    <p>Most library and playback features use your local music files. An internet connection is required
+                        for Microsoft Store installation and for online features such as lyrics retrieval.</p>
+
+                    <figure class="guide-figure" data-zoomable>
+                        <picture>
+                            <source srcset="./assets/5_d.png" media="(prefers-color-scheme: dark)">
+                            <img src="./assets/5.png"
+                                alt="Hora Player Home view showing Cover Flow, recently listened tracks, and library overview"
+                                loading="lazy" />
+                        </picture>
+                        <figcaption>Hora Player’s Home view brings together your recently listened music, recently added
+                            tracks, and local library statistics.</figcaption>
+                    </figure>
+
+                    <div class="guide-callout">
+                        <strong>Quick start</strong>
+                        <p>New to Hora Player? Start by installing the app from the Microsoft Store, then open
+                            <b>Settings → Library → Add music to library → Select folder</b> to point Hora to your music folders.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- 2. Install Hora Player -->
+                <article class="guide-category" data-category="install" hidden>
+                    <header class="article-header">
+                        <small>02 / Getting Started</small>
+                        <h2>Install Hora Player</h2>
+                    </header>
+
+                    <p>Before building your music library, you first need to install Hora Player on your Windows 11
+                        device.</p>
+
+                    <ol class="guide-steps">
+                        <li>Open the <strong>Microsoft Store</strong> on your Windows device.</li>
+                        <li>Search for <strong>Hora Player</strong>.</li>
+                        <li>Select <strong>Hora Player</strong> from the search results.</li>
+                        <li>Select the purchase option and complete the Microsoft Store checkout. If you already own
+                            Hora Player, select <strong>Install</strong> or <strong>Get</strong>, depending on what the
+                            Store displays.</li>
+                        <li>After installation, open Hora Player from the Start menu or Microsoft Store.</li>
+                    </ol>
+
+                    <div class="guide-callout">
+                        <strong>System requirement</strong>
+                        <p>Windows 11 and an audio output device. Store installation and online lyrics require internet access. Local playback works offline.</p>
+                    </div>
+                </article>
+
+                <!-- 3. Get and import music -->
+                <article class="guide-category" data-category="import" hidden>
+                    <header class="article-header">
+                        <small>03 / Library Setup</small>
+                        <h2>Get and import music</h2>
+                    </header>
+
+                    <p>Hora Player supports a wide range of commonly used audio formats, including both lossy and
+                        lossless formats.</p>
+
+                    <h3>Add music to your library</h3>
+                    <p>Before you can browse or play your collection, add the folders that contain your music.</p>
+
+                    <ol class="guide-steps">
+                        <li>Open Hora Player.</li>
+                        <li>Navigate to <strong>Settings</strong>.</li>
+                        <li>Under <strong>Library → Add music to library</strong>, choose <strong>Select folder</strong>.</li>
+                        <li>In the folder picker, select the folder containing your music.</li>
+                        <li>Confirm your selection.</li>
+                    </ol>
+
+                    <p>Hora Player scans the selected folder, including all of its subfolders, and adds supported audio
+                        files to its library. Each import operation selects one folder. Repeat <strong>Add music to
+                            library</strong> for another folder. The supported formats are enumerated in the scanning
+                        process; when the scan has finished, open <strong>Songs</strong>, <strong>Albums</strong>, or
+                        <strong>Artists</strong> to browse the imported music.
+                    </p>
+
+                    <div class="guide-callout">
+                        <strong>Important</strong>
+                        <p>Adding music to Hora Player does not move your files into a new location. Keep the original
+                            files available on your device.</p>
+                    </div>
+
+                    <h3>Supported audio formats</h3>
+                    <div class="guide-table-wrap">
+                        <table class="guide-table">
+                            <thead>
+                                <tr>
+                                    <th>Format</th>
+                                    <th>Format description</th>
+                                    <th>Extension</th>
+                                    <th>Notes</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>MP3</strong></td>
+                                    <td>MPEG-1 Audio Layer III</td>
+                                    <td><code>.mp3</code></td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>WMA</strong></td>
+                                    <td>Windows Media Audio</td>
+                                    <td><code>.wma</code></td>
+                                    <td>Supports standard WMA, WMA Pro, and WMA Lossless</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>AAC</strong></td>
+                                    <td>Advanced Audio Coding</td>
+                                    <td><code>.aac</code> / <code>.m4a</code> / <code>.mp4</code></td>
+                                    <td>Audio files only; Hora Player is a music player, not a video player.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>ALAC</strong></td>
+                                    <td>Apple Lossless Audio Codec</td>
+                                    <td><code>.m4a</code> / <code>.mp4</code></td>
+                                    <td>Audio files only; Hora Player is a music player, not a video player.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>FLAC</strong></td>
+                                    <td>Free Lossless Audio Codec</td>
+                                    <td><code>.flac</code></td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>AIFF</strong></td>
+                                    <td>Audio Interchange File Format</td>
+                                    <td><code>.aiff</code> / <code>.aif</code></td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>WAV</strong></td>
+                                    <td>Waveform Audio File Format</td>
+                                    <td><code>.wav</code></td>
+                                    <td></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="guide-note"><strong>Note:</strong> Hora Player does not support DRM-protected audio files.
+                    </p>
+
+                    <h3>Supported music tags</h3>
+                    <p>When importing music into your library, Hora Player automatically scans and reads the following
+                        metadata tags:</p>
+                    <div class="guide-table-wrap">
+                        <table class="guide-table">
+                            <thead>
+                                <tr>
+                                    <th>Tag</th>
+                                    <th>Notes</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Title</strong></td>
+                                    <td>When no title tag exists, the title is derived from the filename for every
+                                        supported format</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Artist</strong></td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Album Artist</strong></td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Album</strong></td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Genre</strong></td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Advisory</strong></td>
+                                    <td>Hora checks the Apple explicit content rating in <code>.m4a</code> and <code>.mp4</code> files.
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Lyrics</strong></td>
+                                    <td>Supports both synchronized and unsynchronized embedded lyrics. The type is
+                                        detected automatically.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Year</strong></td>
+                                    <td>Hora reads the first four digits of the year tag.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Track Number</strong></td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Track Total</strong></td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Disc Number</strong></td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Disc Total</strong></td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Cover</strong></td>
+                                    <td>Embedded cover art only. External image files are not supported.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h4>Metadata limitations and recommendations</h4>
+                    <ul>
+                        <li>Metadata tags not listed above are ignored.</li>
+                        <li>Hora Player <strong>never modifies or writes metadata</strong> to your audio files.</li>
+                        <li>For the best library experience, maintain clean and consistent metadata. Avoid unnecessary
+                            additions to titles, such as <code>Song Name (Album Version) [Explicit]</code>.</li>
+                        <li>Tracks with missing album metadata are displayed in the <strong>Songs</strong> view. Tracks
+                            are assigned to an album and artists through their metadata and may be shown in album or
+                            artist views when that metadata is available. Unknown artists and genres are represented by
+                            <strong>Unknown</strong> and <strong>Untagged</strong> placeholders.
+                        </li>
+                    </ul>
+                    <p class="guide-note"><strong>Note:</strong> When a file has no title tag, Hora Player uses the
+                        filename without its extension as the track title. This fallback applies to all supported
+                        formats, including WAV.</p>
+
+                    <h3>Where to get music?</h3>
+                    <p>We encourage supporting artists by purchasing music through legitimate digital music stores. The
+                        following stores offer music downloads in formats compatible with Hora Player (check each
+                        release’s download options before purchasing):</p>
+                    <ul>
+                        <li><a href="https://get.bandcamp.help/en/articles/15263234-in-which-formats-can-i-download-my-purchases"
+                                target="_blank" rel="noopener noreferrer">Bandcamp</a>: MP3, FLAC, AAC, ALAC, WAV and
+                            AIFF are among its supported download formats. Bandcamp also offers Ogg Vorbis, which Hora
+                            Player does not support.</li>
+                        <li><a href="https://support.apple.com/en-ie/guide/itunes/itns15657/windows" target="_blank"
+                                rel="noopener noreferrer">iTunes Store</a>: current music purchases are offered as
+                            DRM-free AAC files. Older purchases may still be DRM-protected and cannot be played by Hora
+                            Player.</li>
+                        <li><a href="https://digprjsurvey.amazon.co.uk/csad/help/node/G6S668ZHKA8MK6T7" target="_blank"
+                                rel="noopener noreferrer">Amazon Digital Music Store</a>: purchased music can be
+                            downloaded as MP3 files. Amazon Music Prime and Unlimited subscription downloads are
+                            intended for offline playback inside the Amazon Music app and are not downloadable to other
+                            computer music players.</li>
+                        <li><a href="https://help.qobuz.com/en/articles/10167-what-are-the-different-audio-formats-available-for-download"
+                                target="_blank" rel="noopener noreferrer">Qobuz Download Store</a>: offers formats
+                            including WAV, AIFF, ALAC, FLAC, MP3 and AAC, depending on the selected quality. Qobuz also
+                            offers DSD on some purchases, which Hora Player does not support.</li>
+                    </ul>
+                </article>
+
+                <!-- 4. Tour Hora Player interface -->
+                <article class="guide-category" data-category="interface" hidden>
+                    <header class="article-header">
+                        <small>04 / Navigation &amp; Views</small>
+                        <h2>Tour Hora Player interface</h2>
+                    </header>
+
+                    <h3>Main window</h3>
+                    <p>The main window represents Hora’s application window.</p>
+                    <ul>
+                        <li><strong>Back:</strong> Navigates to the previous view.</li>
+                        <li><strong>Toggle navigation:</strong> Shows or collapses the sidebar.</li>
+                        <li><strong>Search box:</strong> Searches your library for songs, albums, playlists, and
+                            artists. Hidden while using Doina Mode.</li>
+                        <li><strong>Window controls:</strong> Minimize, maximize and close the app.</li>
+                    </ul>
+
+                    <figure class="guide-figure" data-zoomable>
+                        <picture>
+                            <source srcset="./assets/3_d.png" media="(prefers-color-scheme: dark)">
+                            <img src="./assets/3.png"
+                                alt="Hora Player main window showing top search bar dropdown, sidebar, album grid, and bottom Player Box"
+                                loading="lazy" />
+                        </picture>
+                        <figcaption>Main window with instant library search, sidebar navigation, and the floating Player
+                            Box along the bottom.</figcaption>
+                    </figure>
+
+                    <h3>Sidebar</h3>
+                    <p>The sidebar provides quick access to the different sections of Hora Player. The sidebar is
+                        automatically hidden while using Doina Mode.</p>
+                    <ul>
+                        <li><strong>Home:</strong> Main landing page.</li>
+                        <li><strong>Doina Mode:</strong> Immersive, minimal lyrics-focused experience.</li>
+                        <li><strong>Albums:</strong> Browse your music collection by albums.</li>
+                        <li><strong>Playlists:</strong> Access and manage your playlists.</li>
+                        <li><strong>Artists:</strong> Browse your library by artists.</li>
+                        <li><strong>Songs:</strong> Browse your entire music library, with genre filter pills.</li>
+                        <li><strong>Settings:</strong> Configure Hora Player.</li>
+                    </ul>
+
+                    <h3>Player Box</h3>
+                    <p>The Player Box is a floating media control bar that provides access to playback controls and
+                        information about the currently playing track. It remains hidden when the application starts and
+                        becomes visible once playback begins.</p>
+                    <p class="guide-note"><strong>Responsive layout:</strong> Some Player Box features may be hidden
+                        automatically when the application window is resized to a smaller width.</p>
+                    <ul>
+                        <li><strong>Now playing section:</strong> Displays the current track’s cover artwork and title,
+                            alongside the NOW PLAYING indicator.</li>
+                        <li><strong>Love:</strong> Marks the current track as loved.</li>
+                        <li><strong>Queue:</strong> Opens the playback queue panel, displaying tracks in playback order.
+                        </li>
+                        <li><strong>Progress section:</strong> Displays the current playback position, elapsed time, and
+                            total track duration. Includes a slider for seeking through the track.</li>
+                        <li><strong>Repeat / Previous / Play-Pause / Next / Shuffle:</strong> Core transport controls.
+                        </li>
+                        <li><strong>Volume:</strong> Opens the volume panel.</li>
+                    </ul>
+
+                    <h4>Playback Queue Panel</h4>
+                    <p>Selecting the <strong>Queue</strong> button opens the queue panel, where you can manage upcoming
+                        tracks. To rearrange the playback order, <strong>drag and drop tracks</strong> into your
+                        preferred position.</p>
+                    <ul>
+                        <li><strong>Clear:</strong> Removes all queued tracks except the current song.</li>
+                        <li><strong>Remove from Queue:</strong> Removes an individual track from the queue.</li>
+                        <li><strong>Play This Track:</strong> Immediately plays the selected track from the queue.</li>
+                    </ul>
+
+                    <h4>Volume Panel</h4>
+                    <p>Selecting the <strong>Volume</strong> button opens the volume panel, allowing you to adjust Hora
+                        Player’s playback volume independently of your Windows system volume. Hora Player automatically
+                        remembers your volume setting between application sessions. When toggling mute off, the
+                        previously selected volume level is restored.</p>
+                    <ul>
+                        <li><strong>Mute:</strong> Mutes Hora Player’s audio playback.</li>
+                        <li><strong>Volume Slider:</strong> Drag the slider to increase or decrease the application’s
+                            playback volume.</li>
+                    </ul>
+
+                    <h3>Browsing your music</h3>
+                    <p>Hora Player organizes your collection into dedicated views. Select a view from the sidebar to
+                        browse the corresponding part of your library.</p>
+                    <ul>
+                        <li><strong>Albums:</strong> Browse music grouped into albums. Select an album to open its page
+                            and access its tracks and album-level actions.</li>
+                        <li><strong>Artists:</strong> Browse artists represented in your library and open an artist to
+                            explore its associated music.</li>
+                        <li><strong>Songs:</strong> Browse the full list of tracks in your library. Use the genre filter
+                            pills to narrow the list by genre. Tracks without the metadata required to be grouped into
+                            an album or artist remain available in the Songs view.</li>
+                        <li><strong>Playlists:</strong> Open and manage your user-created and Hora-generated playlists.
+                        </li>
+                    </ul>
+                    <p>Use the search box in the main window to search your library for songs, albums, playlists, and
+                        artists. Search is limited to music and playlists already represented in your Hora Player
+                        library; it is not a search for music available on the internet.</p>
+
+                    <figure class="guide-figure" data-zoomable>
+                        <picture>
+                            <source srcset="./assets/6_d.png" media="(prefers-color-scheme: dark)">
+                            <img src="./assets/6.png" alt="Hora Player Album detail page" loading="lazy" />
+                        </picture>
+                        <figcaption>Album detail view.</figcaption>
+                    </figure>
+
+                    <h3>Homepage</h3>
+                    <p>The <strong>Home</strong> page is Hora Player’s default page when you open the application. It
+                        brings together your recently played music, recently added tracks, and library
+                        listening statistics.</p>
+                    <p class="guide-note"><strong>Note:</strong> When your music library is empty, most sections of the
+                        Home page will not be displayed.</p>
+
+                    <h4>Cover Flow</h4>
+                    <p>Cover Flow displays a dynamic wall of artwork, up to 6 artwork entries, from your music library,
+                        along with a greeting based on your Windows username. It also features up to <strong>10
+                            most recently listened tracks</strong> in a horizontal grid. The icon at the bottom of each
+                        item indicates whether selecting it opens its <strong>Album page</strong> (when album metadata
+                        exists) or the <strong>Songs page</strong>.</p>
+
+                    <h4>Recently Added</h4>
+                    <p>Displays up to <strong>8 most recently added songs</strong> in your library, each showing its
+                        artwork, song title, and artist name when available.</p>
+
+                    <h4>Library Overview</h4>
+                    <p>Provides a quick overview of your music library—including library size, number of songs, albums,
+                        artists, genres, and total plays—alongside your <strong>3 most-played tracks</strong>. Hover over a track’s
+                        artwork to view its title, artist name, and play count.</p>
+                </article>
+
+                <!-- 5. Doina Mode -->
+                <article class="guide-category" data-category="doina" hidden>
+                    <header class="article-header">
+                        <small>05 / Focused Listening</small>
+                        <h2>Doina Mode</h2>
+                    </header>
+
+                    <p>Doina Mode is an immersive, minimal view built around the currently playing song and its lyrics,
+                        whether synchronized or unsynchronized.</p>
+                    <p>To keep the experience focused, the sidebar, Player Box, and search box are hidden while Doina
+                        Mode is active. Leaving Doina Mode restores them. The window also receives a subtle tint based
+                        on the current song’s artwork, creating a calmer appearance while retaining Hora Player’s native
+                        look.</p>
+
+                    <figure class="guide-figure" data-zoomable>
+                        <picture>
+                            <source srcset="./assets/15_d.png" media="(prefers-color-scheme: dark)">
+                            <img src="./assets/15.png"
+                                alt="Doina Mode displaying album artwork, playback controls on the left, and synchronized lyrics on the right"
+                                loading="lazy" />
+                        </picture>
+                        <figcaption>Doina Mode pairs album-tinted minimalism with synchronized or plain lyrics.
+                        </figcaption>
+                    </figure>
+
+                    <h3>Entering and exiting Doina Mode</h3>
+                    <ul>
+                        <li><strong>To enter Doina Mode:</strong> Select <strong>Doina Mode</strong> in the sidebar.
+                        </li>
+                        <li><strong>To exit Doina Mode:</strong> Select the <strong>Back</strong> button to return to
+                            the previous page, or select <strong>Toggle Navigation</strong> next to the Back button to
+                            reveal the sidebar and choose another view.</li>
+                    </ul>
+
+                    <h3>Left side</h3>
+                    <p>The left side displays the current song’s artwork, title, artist, and advisory label, if
+                        available, along with playback controls: elapsed time, progress slider, total duration,
+                        <strong>Love</strong>, <strong>Repeat</strong>, <strong>Previous Track</strong>,
+                        <strong>Play/Pause</strong>, <strong>Next Track</strong>, <strong>Shuffle</strong>, and
+                        <strong>Volume</strong>.
+                    </p>
+                    <p class="guide-note"><strong>Note:</strong> The Queue button and Queue panel are not available in
+                        Doina Mode.</p>
+
+                    <h3>Right side</h3>
+                    <p>The right side displays the song’s lyrics. Doina Mode automatically detects and displays
+                        synchronized or unsynchronized lyrics.</p>
+                    <ul>
+                        <li><strong>Synchronized Lyrics:</strong> Each line appears according to its embedded timestamp.
+                            You can scroll up and down to view the lyrics; if you scroll away from the currently playing
+                            line, Hora automatically brings the current lyric back into view. Click any lyric line to
+                            seek playback to its corresponding position in the song.</li>
+                        <li><strong>Unsynchronized Lyrics:</strong> All lyrics are displayed together in a scrollable
+                            text area. Individual lines cannot be clicked to seek.</li>
+                    </ul>
+
+                    <figure class="guide-figure" data-zoomable>
+                        <picture>
+                            <source srcset="./assets/17_d.png" media="(prefers-color-scheme: dark)">
+                            <img src="./assets/17.png"
+                                alt="Doina Mode showing active highlighted lyric line for interactive seeking"
+                                loading="lazy" />
+                        </picture>
+                        <figcaption>Click any line in synchronized lyrics to jump directly to that timestamp.
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <!-- 6. Playlists -->
+                <article class="guide-category" data-category="playlists" hidden>
+                    <header class="article-header">
+                        <small>06 / Curation</small>
+                        <h2>Playlists</h2>
+                    </header>
+
+                    <p>Playlists let you organize your music into custom collections based on a particular mood,
+                        occasion, genre, or personal preference. Hora Player supports two types of playlists, indicated
+                        at the bottom of each playlist page:</p>
+                    <ul>
+                        <li><strong>User-Created Playlists:</strong> Playlists manually created and managed by you.</li>
+                        <li><strong>Hora-Generated Playlists:</strong> Automatically generated playlists maintained by
+                            Hora Player based on certain conditions—for example, <strong>Loved Songs</strong> contains
+                            all tracks you have marked as Loved.</li>
+                    </ul>
+
+                    <figure class="guide-figure" data-zoomable>
+                        <picture>
+                            <source srcset="./assets/14_d.png" media="(prefers-color-scheme: dark)">
+                            <img src="./assets/14.png"
+                                alt="Playlists view with Create a playlist dialog showing custom artwork, title, and description"
+                                loading="lazy" />
+                        </picture>
+                        <figcaption>Create custom playlists with a title, description, and cover image.</figcaption>
+                    </figure>
+
+                    <h3>Create, edit, and delete playlists</h3>
+                    <h4>Create a playlist</h4>
+                    <ol class="guide-steps">
+                        <li>Navigate to the <strong>Playlists</strong> page using the sidebar.</li>
+                        <li>Select <strong>+ Create a Playlist</strong>.</li>
+                        <li>Enter a playlist title (required), and optionally add a description and playlist artwork.
+                        </li>
+                        <li>Select <strong>Create</strong>.</li>
+                    </ol>
+
+                    <h4>Edit or delete a playlist</h4>
+                    <ol class="guide-steps">
+                        <li>Open the playlist you want to modify.</li>
+                        <li>Select the <strong>⋯ More</strong> button.</li>
+                        <li>Choose <strong>Edit playlist</strong> to update the title, description or artwork, then select <strong>Edit</strong> to save. To delete the playlist, choose <strong>Remove from library</strong> from the playlist’s More menu. Its songs stay in your library.</li>
+                    </ol>
+
+                    <h3>Add and remove songs</h3>
+                    <ul>
+                        <li><strong>From the Playlist Page:</strong> Open the playlist, select <strong>Add to playlist</strong>, check the songs you want from the alphabetical library list, and select
+                            <strong>Add</strong>.
+                        </li>
+                        <li><strong>Using the More Menu:</strong> Select <strong>⋯ More</strong> next to any song in
+                            Albums, Playlists, or Songs, select <strong>Add to Playlist</strong>, choose the destination
+                            playlist, and select <strong>Add</strong>.</li>
+                        <li><strong>Add All Songs from Album or Playlist:</strong> Open an album or playlist, select
+                            <strong>⋯ More</strong> next to <strong>Play</strong> and <strong>Shuffle Play</strong>, and
+                            select <strong>Add all songs to playlist</strong>.
+                        </li>
+                        <li><strong>Remove a Song from a Playlist:</strong> Open the playlist, select the song’s
+                            <strong>⋯ More</strong> button, and select <strong>Remove from playlist</strong>. This
+                            removes the song from the playlist, not from your music library.
+                        </li>
+                    </ul>
+
+                    <h3>Import and export playlists (.hp)</h3>
+                    <p>Hora Player supports importing and exporting playlists using its native <code>.hp</code> playlist
+                        format (for example, <code>My Playlist.hp</code>). Exported playlists preserve the playlist
+                        title, description, a separate copy of the playlist artwork, and song references with playback
+                        order—without duplicating your audio files.</p>
+                    <p>Exported playlists and their artwork are saved to <code>Documents/Hora Exported Playlists</code>.
+                    </p>
+
+                    <h4>How playlist importing works</h4>
+                    <ul>
+                        <li><strong>Song already in the library:</strong> Hora reuses the library entry if the file still exists at the exported path.</li>
+                        <li><strong>Song not found in library:</strong> Hora Player attempts to locate the original
+                            audio file at its referenced path; if accessible, it is added to your library and included
+                            in the playlist.</li>
+                        <li><strong>Song unavailable:</strong> Skipped during import. If none of the songs can be found,
+                            Hora skips the entire playlist. The artwork also needs to be accessible at its saved path.
+                        </li>
+                    </ul>
+
+                    <h4>Import or export steps</h4>
+                    <ul>
+                        <li><strong>Import a Playlist:</strong> Go to <strong>Settings → Playlists → Import playlists</strong> and
+                            select one or more <code>.hp</code> files.</li>
+                        <li><strong>Export a Single Playlist:</strong> Open the playlist, select <strong>⋯ More</strong>
+                            next to Play, and select <strong>Export This Playlist</strong>.</li>
+                        <li><strong>Export All Playlists:</strong> Go to <strong>Settings → Playlists → Export all playlists → Export playlists</strong>. Empty playlists and the auto-generated <strong>Loved songs</strong>
+                            playlist are skipped.</li>
+                    </ul>
+                </article>
+
+                <!-- 7. Manage your library -->
+                <article class="guide-category" data-category="library" hidden>
+                    <header class="article-header">
+                        <small>07 / Lyrics, Metadata &amp; Cleanup</small>
+                        <h2>Manage your library</h2>
+                    </header>
+
+                    <h3>Lyrics in Hora Player</h3>
+                    <p>Hora Player displays embedded or saved lyrics in <strong>Doina Mode</strong>.</p>
+
+                    <h4>Automatically retrieve and save online lyrics</h4>
+                    <p>Hora Player can automatically retrieve lyrics from <strong>LRCLIB</strong> and save them to its
+                        internal database. Availability depends on the track and LRCLIB’s result.</p>
+                    <ol class="guide-steps">
+                        <li>Navigate to the <strong>Settings</strong> page.</li>
+                        <li>Under <strong>Integrations</strong>, enable <strong>Save online lyrics to database</strong>. Play a song in Doina Mode to look up missing lyrics.</li>
+                    </ol>
+                    <p class="guide-note"><strong>Important:</strong> Online lyrics will not overwrite existing lyrics.
+                        If a song already has its Lyrics field populated, Hora Player preserves its existing lyrics.</p>
+
+                    <h4>Add or edit lyrics manually</h4>
+                    <ol class="guide-steps">
+                        <li>Navigate to the <strong>Songs</strong> page, or open an album or playlist.</li>
+                        <li>Select the song’s <strong>⋯ More</strong> button and choose <strong>Edit Lyrics</strong>.
+                        </li>
+                        <li>Type or modify lyrics manually, or select <strong>Load Lyrics</strong> to import a
+                            <code>.txt</code> or <code>.lrc</code> file.
+                        </li>
+                        <li>Select <strong>Edit</strong> to save your changes.</li>
+                    </ol>
+                    <p class="guide-note"><strong>Note:</strong> Lyrics are stored in Hora Player’s internal database
+                        rather than written to your audio file’s metadata, so lyrics work across every supported audio
+                        format, including WAV.</p>
+
+                    <h3>Managing music metadata and artwork</h3>
+                    <p>Because Hora maintains its own database, changes made externally to your audio files’ metadata
+                        will not automatically appear in your library until you refresh metadata. Refresh keeps existing lyrics. To replace them, use <strong>Edit lyrics</strong>.</p>
+                    <ul>
+                        <li><strong>Refresh an Individual Song:</strong> Select the song’s <strong>⋯ More</strong>
+                            button and choose <strong>Refresh Metadata</strong>.</li>
+                        <li><strong>Refresh Multiple Songs:</strong> Open the album, artist or playlist, select <strong>⋯
+                                More</strong> next to <strong>Play</strong> and <strong>Shuffle Play</strong>, and
+                            choose <strong>Refresh Metadata</strong>.</li>
+                    </ul>
+                    <p><strong>Important:</strong> Individual song artwork cannot be edited directly in Hora Player.
+                        Modify embedded cover art using an external metadata editor such as <a
+                            href="https://www.mp3tag.de/en/" target="_blank" rel="noopener noreferrer">Mp3tag</a>, then
+                        run <strong>Refresh Metadata</strong> in Hora Player.</p>
+
+                    <h4>Change a playlist’s artwork</h4>
+                    <ol class="guide-steps">
+                        <li>Open the user-created playlist on the <strong>Playlists</strong> page.</li>
+                        <li>Select <strong>⋯ More</strong> next to <strong>Play</strong> and <strong>Shuffle
+                                Play</strong>, then select <strong>Edit Playlist</strong>.</li>
+                        <li>Select the existing artwork to open the file picker, choose an image, and select
+                            <strong>Edit</strong> to save.
+                        </li>
+                    </ol>
+
+                    <h3>Removing music from your library</h3>
+                    <p><strong>Your original audio files are never moved, modified, or deleted by library management
+                            actions.</strong> However, removing music from your library permanently deletes its
+                        associated library entries and listening statistics (play count and last listened date).</p>
+                    <ul>
+                        <li><strong>Remove an Individual Song:</strong> Select the song’s <strong>⋯ More</strong> button
+                            and select <strong>Remove from Library</strong>.</li>
+                        <li><strong>Remove Multiple Songs:</strong> Open the album or artist page, select
+                            <strong>⋯ More</strong> next to Play, and select <strong>Remove from Library</strong>.
+                        </li>
+                        <li><strong>Remove Your Entire Library:</strong> Go to <strong>Settings → Library → Remove entire library → Remove library</strong> and select <strong>Yes</strong> to confirm.</li>
+                    </ul>
+                </article>
+
+                <!-- 8. Keyboard shortcuts -->
+                <article class="guide-category" data-category="shortcuts" hidden>
+                    <header class="article-header">
+                        <small>08 / Quick Controls</small>
+                        <h2>Keyboard shortcuts</h2>
+                    </header>
+
+                    <p>Hora Player includes keyboard shortcuts that let you quickly control playback, manage your music,
+                        and interact with Doina Mode without reaching for your mouse.</p>
+
+                    <h3>Playback and library controls</h3>
+                    <div class="guide-table-wrap">
+                        <table class="guide-table">
+                            <thead>
+                                <tr>
+                                    <th>Shortcut</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><kbd>Control</kbd> + <kbd>L</kbd></td>
+                                    <td>Love current playing track.</td>
+                                </tr>
+                                <tr>
+                                    <td><kbd>Control</kbd> + <kbd>Q</kbd></td>
+                                    <td>Open Queue Panel.</td>
+                                </tr>
+                                <tr>
+                                    <td><kbd>Control</kbd> + <kbd>R</kbd></td>
+                                    <td>Turn repeat on or off.</td>
+                                </tr>
+                                <tr>
+                                    <td><kbd>Control</kbd> + <kbd>B</kbd></td>
+                                    <td>Go to previous track.</td>
+                                </tr>
+                                <tr>
+                                    <td><kbd>Control</kbd> + <kbd>P</kbd></td>
+                                    <td>Play or pause the track.</td>
+                                </tr>
+                                <tr>
+                                    <td><kbd>Spacebar</kbd></td>
+                                    <td>Play or pause the track.</td>
+                                </tr>
+                                <tr>
+                                    <td><kbd>Control</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd></td>
+                                    <td>Play all songs from library.</td>
+                                </tr>
+                                <tr>
+                                    <td><kbd>Control</kbd> + <kbd>F</kbd></td>
+                                    <td>Go to next track.</td>
+                                </tr>
+                                <tr>
+                                    <td><kbd>Control</kbd> + <kbd>S</kbd></td>
+                                    <td>Turn shuffle on or off.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h3>Doina Mode controls</h3>
+                    <div class="guide-table-wrap">
+                        <table class="guide-table">
+                            <thead>
+                                <tr>
+                                    <th>Shortcut</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><kbd>Control</kbd> + <kbd>I</kbd></td>
+                                    <td>Decrease synchronized lyrics size.</td>
+                                </tr>
+                                <tr>
+                                    <td><kbd>Control</kbd> + <kbd>O</kbd></td>
+                                    <td>Increase synchronized lyrics size.</td>
+                                </tr>
+                                <tr>
+                                    <td><kbd>Control</kbd> + <kbd>U</kbd></td>
+                                    <td>Reset Doina Mode zoom to its default level.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <ul>
+                        <li>Keyboard shortcuts may behave differently depending on your device’s language and keyboard
+                            layout.</li>
+                        <li>Some controls also display their associated keyboard shortcut in a tooltip when hovering
+                            over them.</li>
+                    </ul>
+                </article>
+
+                <!-- 9. Change Hora Player Settings -->
+                <article class="guide-category" data-category="settings" hidden>
+                    <header class="article-header">
+                        <small>09 / Preferences &amp; Audio</small>
+                        <h2>Change Hora Player settings</h2>
+                    </header>
+
+                    <p>You can customize Hora Player and manage your music library by navigating to the
+                        <strong>Settings</strong> page.
+                    </p>
+
+                    <figure class="guide-figure" data-zoomable>
+                        <picture>
+                            <source srcset="./assets/2_d.png" media="(prefers-color-scheme: dark)">
+                            <img src="./assets/2.png"
+                                alt="Hora Player Settings page showing volume normalization, shuffle algorithm, 10-band equalizer, and Exclusive Mode"
+                                loading="lazy" />
+                        </picture>
+                        <figcaption>Playback settings include volume normalization, Smart shuffle, a 10-band equalizer,
+                            and Exclusive Mode.</figcaption>
+                    </figure>
+
+                    <h3>Library</h3>
+                    <div class="guide-table-wrap">
+                        <table class="guide-table">
+                            <thead>
+                                <tr>
+                                    <th>Setting</th>
+                                    <th>Description</th>
+                                    <th>Notes</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Add music to library</strong></td>
+                                    <td>Opens a folder picker for selecting one folder containing music to add.</td>
+                                    <td>Hora scans all subfolders within that folder. Repeat the action to add another
+                                        folder.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Remove entire library</strong></td>
+                                    <td>Removes every entry from Hora Player’s internal database.</td>
+                                    <td>This also deletes playlists, saved lyrics and listening statistics. Back up your library first.
+                                        Original music files remain untouched.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h3>Playlists</h3>
+                    <div class="guide-table-wrap">
+                        <table class="guide-table">
+                            <thead>
+                                <tr>
+                                    <th>Setting</th>
+                                    <th>Description</th>
+                                    <th>Notes</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Export all playlists</strong></td>
+                                    <td>Exports applicable playlists to <code>Documents/Hora Exported Playlists/</code>.
+                                    </td>
+                                    <td>Empty playlists are skipped. The Loved songs auto-generated playlist is excluded
+                                        by name.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Import playlists</strong></td>
+                                    <td>Opens a file dialog where you can select one or more previously exported Hora
+                                        playlists.</td>
+                                    <td>Songs that cannot be found are skipped.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h3>Playback</h3>
+                    <div class="guide-table-wrap">
+                        <table class="guide-table">
+                            <thead>
+                                <tr>
+                                    <th>Setting</th>
+                                    <th>Description</th>
+                                    <th>Notes</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Enable volume normalization</strong></td>
+                                    <td>Analyzes tracks to help maintain consistent playback volume.</td>
+                                    <td>Some tracks may play louder or quieter than their original levels.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Set shuffle algorithm</strong></td>
+                                    <td>Selects how Hora Player shuffles music: <strong>Default</strong> or
+                                        <strong>Smart</strong>.
+                                    </td>
+                                    <td><strong>Default</strong> uses Fisher-Yates randomization. <strong>Smart</strong>
+                                        spreads tracks with the same combined artist names across the queue. Both modes keep the current track first.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Equalizer</strong></td>
+                                    <td>Enables the built-in 10-band equalizer with presets or custom tuning.</td>
+                                    <td>Affects Hora Player playback only. Modifying a preset band automatically
+                                        switches to <strong>Custom</strong> mode and saves automatically.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Exclusive Mode</strong></td>
+                                    <td>Allows Hora Player to take exclusive control of your audio device during
+                                        playback.</td>
+                                    <td>Other applications may have their audio interrupted while Hora Player is using
+                                        the device.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h3>Interface &amp; Integrations</h3>
+                    <figure class="guide-figure" data-zoomable>
+                        <picture>
+                            <source srcset="./assets/7_d.png" media="(prefers-color-scheme: dark)">
+                            <img src="./assets/7.png" alt="Import artist images dialog in Hora Player Settings"
+                                loading="lazy" />
+                        </picture>
+                        <figcaption>Assign custom circular artist images by clicking or dragging local pictures onto any
+                            artist.</figcaption>
+                    </figure>
+
+                    <div class="guide-table-wrap">
+                        <table class="guide-table">
+                            <thead>
+                                <tr>
+                                    <th>Setting</th>
+                                    <th>Description</th>
+                                    <th>Notes</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Reset Doina Mode zoom</strong></td>
+                                    <td>Resets the Doina Mode zoom level to its default setting.</td>
+                                    <td>Under <strong>Interface</strong>.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Import local artist images</strong></td>
+                                    <td>Lets you assign local images to artists in your library.</td>
+                                    <td>Drag and drop an image onto an artist’s circular artwork, or click it to open a
+                                        file dialog.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Save online lyrics to database</strong></td>
+                                    <td>Automatically saves retrieved online lyrics to Hora Player’s internal database.
+                                    </td>
+                                    <td>Does not overwrite existing lyrics.</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Fix incorrect duration</strong></td>
+                                    <td>Updates the reported duration of tracks affected by encoding errors.</td>
+                                    <td>On by default. Hora updates the stored duration when playback ends and the measured length differs by at least one second.
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </article>
+
+                <!-- 10. Windows integration -->
+                <article class="guide-category" data-category="windows" hidden>
+                    <header class="article-header">
+                        <small>10 / System Features</small>
+                        <h2>Windows integration</h2>
+                    </header>
+
+                    <p>Hora Player integrates with Windows media features, allowing you to control playback and view the
+                        current track without keeping the main application window in the foreground.</p>
+
+                    <figure class="guide-figure" data-zoomable>
+                        <picture>
+                            <source srcset="./assets/9_d.png" media="(prefers-color-scheme: dark)">
+                            <img src="./assets/9.png"
+                                alt="Windows 11 Quick Settings media transport controls showing Hora Player current track artwork and playback buttons"
+                                loading="lazy" />
+                        </picture>
+                        <figcaption>Windows System Media Transport Controls display Hora Player’s current track and
+                            artwork inside Quick Settings.</figcaption>
+                    </figure>
+
+                    <h3>Taskbar controls</h3>
+                    <p>Hover over the Hora Player icon on the Windows taskbar to open its thumbnail preview, which
+                        includes media controls for <strong>Play/Pause</strong>, <strong>Previous</strong>, and
+                        <strong>Next</strong>.
+                    </p>
+
+                    <h3>Quick Settings and lock screen</h3>
+                    <p>Hora Player supports the Windows System Media Transport Controls (SMTC):</p>
+                    <ul>
+                        <li><strong>Quick Settings:</strong> Open the Windows Quick Settings panel from the
+                            network/Wi-Fi area of the taskbar to access playback controls alongside the current track’s
+                            artwork.</li>
+                        <li><strong>Lock screen:</strong> Windows can also display Hora Player’s media controls and
+                            current track artwork on the lock screen.</li>
+                    </ul>
+
+                    <h3>Hardware media controls</h3>
+                    <p>Hora Player supports compatible hardware media controls, allowing you to control playback using
+                        media keys on keyboards and supported headsets without interacting with the application window.
+                    </p>
+                </article>
+
+                <!-- 11. Data, storage, and backups -->
+                <article class="guide-category" data-category="backups" hidden>
+                    <header class="article-header">
+                        <small>11 / Files &amp; Privacy</small>
+                        <h2>Data, storage, and backups</h2>
+                    </header>
+
+                    <p>Hora Player maintains its own library database and settings. The database stores imported
+                        metadata, playlists, lyrics saved through Hora Player, and listening statistics. It does not
+                        contain copies of your original audio files.</p>
+
+                    <h3>Default data locations</h3>
+                    <div class="guide-table-wrap">
+                        <table class="guide-table">
+                            <thead>
+                                <tr>
+                                    <th>Data</th>
+                                    <th>Default location</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Music library database</strong></td>
+                                    <td><code>Documents\Hora Player\Library.db</code></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Application settings</strong></td>
+                                    <td><code>%LOCALAPPDATA%\Hora Player\settings.json</code></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Exported playlists</strong></td>
+                                    <td><code>Documents\Hora Exported Playlists</code></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h3>Back up your Hora Player data</h3>
+                    <ol class="guide-steps">
+                        <li>Close Hora Player.</li>
+                        <li>Copy the <code>Documents\Hora Player</code> folder to a separate backup location.</li>
+                        <li>Copy the <code>%LOCALAPPDATA%\Hora Player</code> folder to the same backup location.</li>
+                        <li>Keep a separate backup of your original music files.</li>
+                        <li>Keep any exported <code>.hp</code> playlists and their associated artwork if you want an
+                            additional portable record of your playlists.</li>
+                    </ol>
+
+                    <h3>Restore a backup or move to another PC</h3>
+                    <ol class="guide-steps">
+                        <li>Install Hora Player on the destination Windows device.</li>
+                        <li>Close Hora Player before restoring files.</li>
+                        <li>Restore the backed-up <code>Hora Player</code> folders to their corresponding locations
+                            under <code>Documents</code> and <code>%LOCALAPPDATA%</code>.</li>
+                        <li>Make your original music files available on the destination device.</li>
+                        <li>Open Hora Player and check that your library and settings have been restored.</li>
+                    </ol>
+                    <p>Restore music and artwork to the same paths when possible. Adding a new folder imports tracks at their new paths. It does not update paths in exported playlists.</p>
+
+                    <div class="guide-callout">
+                        <strong>Important</strong>
+                        <p>Make a backup before uninstalling Hora Player, resetting Windows, changing Windows user
+                            accounts, or moving to another computer. Do not rely on an uninstall or reinstall operation
+                            to preserve your personal library data.</p>
+                    </div>
+
+                    <h3>Internet access and privacy</h3>
+                    <p>Hora Player is designed around music stored on your device. Adding music to the library does not
+                        move the original audio files. Online lyrics retrieval is an optional internet-connected feature
+                        that sends the track title, combined artist name, and duration to <strong>LRCLIB</strong> when lyrics are missing in Doina Mode. Online lyrics are off by default under <strong>Settings → Integrations</strong>. Exported playlists contain file paths, which can include your Windows username.</p>
+                </article>
+
+                <!-- 12. Troubleshooting and FAQ -->
+                <article class="guide-category" data-category="troubleshooting" hidden>
+                    <header class="article-header">
+                        <small>12 / Solutions</small>
+                        <h2>Troubleshooting and frequently asked questions</h2>
+                    </header>
+
+                    <p>Select a question below for steps to resolve common issues.</p>
+
+                    <div class="faq-list guide-faq-list">
+                        <details class="faq-item" open>
+                            <summary>Music does not appear in the library</summary>
+                            <div class="faq-body">
+                                <ul>
+                                    <li>Confirm that you added the folder containing the music through <strong>Settings
+                                            → Add music to library</strong>.</li>
+                                    <li>Check that the files use one of the supported audio formats (<code>.mp3</code>,
+                                        <code>.wma</code>, <code>.aac</code>, <code>.m4a</code>, <code>.mp4</code>,
+                                        <code>.flac</code>, <code>.aiff</code>, <code>.aif</code>, <code>.wav</code>).
+                                    </li>
+                                    <li>Confirm that the files are accessible from your Windows account and are not
+                                        DRM-protected.</li>
+                                    <li>Check the <strong>Songs</strong> view. Tracks without the metadata required for
+                                        album or artist grouping are available in the <strong>Songs</strong> view.</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>Album artwork is missing or outdated</summary>
+                            <div class="faq-body">
+                                <p>Hora Player reads embedded cover artwork from supported audio files. Separate image
+                                    files placed beside your music are not used as embedded album artwork.</p>
+                                <p>If you have changed a file’s embedded cover, use <strong>Refresh Metadata</strong>
+                                    for the relevant song, album, or playlist so Hora Player can read the updated
+                                    information.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>Changes to tags are not visible</summary>
+                            <div class="faq-body">
+                                <p>Hora Player stores imported metadata in its own library database. Changes made to
+                                    audio files outside the application do not automatically update the library. Use
+                                    <strong>Refresh Metadata</strong> after editing the files with an external tag
+                                    editor.
+                                </p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>Lyrics are not displayed</summary>
+                            <div class="faq-body">
+                                <ul>
+                                    <li>Check whether the track already contains embedded lyrics or lyrics saved in Hora
+                                        Player.</li>
+                                    <li>To allow online lyrics to be saved, open <strong>Settings</strong> and enable
+                                        <strong>Save Online Lyrics to Database</strong>.
+                                    </li>
+                                    <li>Online retrieval requires an internet connection and may not find lyrics for
+                                        every track.</li>
+                                    <li>You can also use <strong>Edit Lyrics</strong> to enter lyrics manually or
+                                        <strong>Load Lyrics</strong> to import a <code>.txt</code> or <code>.lrc</code>
+                                        file.
+                                    </li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>Lyrics are out of sync or the song duration is incorrect</summary>
+                            <div class="faq-body">
+                                <p>Check the audio file’s reported duration. For tracks affected by encoding errors that
+                                    produce an incorrect duration, use <strong>Fix incorrect duration</strong> under
+                                    <strong>Settings → Integrations</strong>. Let the track play to the end. Correcting the duration leaves existing lyrics unchanged. Use <strong>Edit lyrics</strong> to correct timestamps or load a new LRC file.
+                                </p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>There is no sound</summary>
+                            <div class="faq-body">
+                                <ul>
+                                    <li>Check that playback is not paused and that Hora Player is not muted.</li>
+                                    <li>Check the volume slider in Hora Player and the Windows volume controls.</li>
+                                    <li>Confirm that Windows is using the audio output device you intend to use.</li>
+                                    <li>If other applications cannot play audio while Hora Player is active, check
+                                        whether <strong>Exclusive Mode</strong> is enabled. Disabling it may allow other
+                                        applications to share the audio device.</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>The Player Box or Queue button is not visible</summary>
+                            <div class="faq-body">
+                                <p>The Player Box is hidden until playback begins. The sidebar, Player Box, search box,
+                                    and Queue panel are also unavailable while <strong>Doina Mode</strong> is active.
+                                </p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>An imported playlist is missing some songs</summary>
+                            <div class="faq-body">
+                                <p>Hora checks the file path saved for each song, even if the song is in your library. Restore missing files to their original paths and import again. If no tracks can be restored, Hora skips the playlist.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary>I changed or moved my music files</summary>
+                            <div class="faq-body">
+                                <p>Hora Player does not move or manage your original audio files. If you move, rename,
+                                    or delete files outside Hora Player, the library or playlist references may no
+                                    longer point to the expected files. Keep your music in its original location where
+                                    possible, or add the folder containing the files at their new location.</p>
+                            </div>
+                        </details>
+                    </div>
+                </article>
+
+                <!-- 13. Getting help -->
+                <article class="guide-category" data-category="help" hidden>
+                    <header class="article-header">
+                        <small>13 / Support</small>
+                        <h2>Getting help</h2>
+                    </header>
+
+                    <p>For help with Hora Player, use the developer support contact provided on the official Hora Player
+                        Microsoft Store listing or reach out via the <a href="../contact.html">contact page</a>.</p>
+
+                    <p>When reporting a problem, please include:</p>
+                    <ul>
+                        <li>Your Hora Player version and Windows version.</li>
+                        <li>The audio format and, when relevant, the file extension of the affected track.</li>
+                        <li>The steps that led to the problem and what you expected to happen.</li>
+                        <li>Any error message shown by Hora Player.</li>
+                    </ul>
+
+                    <div class="guide-callout">
+                        <strong>Privacy reminder</strong>
+                        <p>Screenshots can help explain interface problems. Remove personal details from screenshots. Never send passwords or payment details.</p>
+                    </div>
+                </article>
+
+                <!-- Previous / Next Category Pagination (Apple User Guide style) -->
+                <nav class="guide-pager" id="guidePager" aria-label="Guide section navigation">
+                    <button type="button" class="pager-btn pager-prev" id="pagerPrev">
+                        <small>Previous</small>
+                        <span id="pagerPrevTitle">—</span>
+                    </button>
+                    <button type="button" class="pager-btn pager-next" id="pagerNext">
+                        <small>Next</small>
+                        <span id="pagerNextTitle">Install Hora Player</span>
+                    </button>
+                </nav>
+            </section>
+        </div>
+    </main>
+
+    <!-- Full-screen Lightbox for Screenshots -->
+    <dialog class="guide-lightbox" id="guideLightbox" aria-label="Enlarged screenshot preview">
+        <div class="lightbox-inner">
+            <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image preview">×</button>
+            <img id="lightboxImg" src="" alt="" />
+            <p id="lightboxCaption"></p>
+        </div>
+    </dialog>
+
+    <script src="./js/guide.js"></script>
+</body>
+
+</html>

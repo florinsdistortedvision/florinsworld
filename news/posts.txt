@@ -1,0 +1,60 @@
+TITLE=Introducing Hora Player 1.0
+TAGS=App Update,v1.0
+DATE=2026-12-13
+CONTENT=
+### **Your music. Your library. Your way.**
+
+Today marks the first official release of Hora Player, a native music player built from the ground up for Windows 11.
+
+Hora was created with a simple idea: listening to your own music should be a beautiful, personal and uncomplicated experience. No subscriptions, no advertisements, no accounts and no unnecessary distractions.
+
+### A better home for your music
+- **A native Windows 11 experience.** Thoughtfully designed using modern Windows technologies, with first-class system integration.
+- **Doina Mode.** An immersive listening experience that brings your music, artwork and lyrics together.
+- **Make it sound your way.** A 10-band equalizer, audio normalization, gapless playback and exclusive audio output.
+- **Rediscover your library.** Smart shuffle, personal playlists, listening statistics and customizable artist artwork.
+- **Private by design.** Your listening habits and music library belong to you, not a server.
+
+### Pay once. Own it.
+
+Hora Player is available for a one-time purchase of $15. No recurring payments, no advertisements and no account required.
+
+Purchasing Hora also gives you access to Owner’s Perks, including discounts on future Florin’s World products and early access to beta builds of your owned applications.
+
+Version 1.0 is only the beginning. Hora will continue to evolve through thoughtful improvements, new features and refinements.
+
+Welcome to Hora Player.
+
+---
+
+#### Made for Windows. Made for music. Made for you.
+
+---POST---
+TITLE=Welcome to Florin’s World
+TAGS=Website
+DATE=2026-12-13
+CONTENT=Thoughtfully designed software. Built for your desktop.
+
+Today, I’m excited to introduce the official Florin’s World website — a new home for my software, ideas and future projects.
+
+Florin’s World is an independent software brand built around the belief that desktop applications should be beautiful, responsive, intuitive and respectful of the people who use them.
+
+### A different approach to software
+
+In an increasingly subscription-driven world, Florin’s World stands for a simpler approach:
+
+- Native applications built with modern Windows technologies.
+- Genuine desktop experiences, not websites packaged as applications.
+- Thoughtful design and seamless Windows 11 integration.
+- Privacy and personal ownership.
+- Fair, affordable, one-time pricing.
+
+### A home for everything Florin’s World
+
+The new website brings together product showcases, comprehensive user guides, software announcements, release notes and information about Owner’s Perks.
+
+It also marks the introduction of Hora Player, the first product in what I hope will become a growing collection of thoughtfully crafted desktop applications.
+
+Every product will share the same principles, with its own personality and purpose.
+
+Thank you for being here at the beginning.

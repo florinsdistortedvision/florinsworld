@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="News, announcements, and updates from florin's world software.">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./products/css/guide.css">
+    <link rel="stylesheet" href="./news/news.css">
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+    <title>News — florin's world software</title>
+</head>
+
+<body page="news">
+    <script src="./js/components.js"></script>
+
+    <main class="guide-shell news-shell">
+        <div class="guide-layout news-layout">
+            <aside class="guide-sidebar news-sidebar" aria-label="News archive">
+                <div class="news-sidebar-heading">
+                    <div>
+                        <span class="news-eyebrow">blog + changelogs</span>
+                        <h1>News</h1>
+                    </div>
+                    <span class="news-post-count" id="newsPostCount">—</span>
+                </div>
+
+                <button type="button" class="guide-toc-mobile-toggle" id="newsMobileToggle" aria-expanded="false">
+                    <span>Browse posts</span>
+                    <span id="newsMobileCurrent">Latest updates</span>
+                </button>
+
+                <nav class="guide-toc news-toc" id="newsToc" aria-label="Filter and browse news posts">
+                    <div class="news-filter-panel">
+                        <p class="news-section-label">Filter by topic</p>
+                        <div class="news-filter-pills" id="newsTagFilters" aria-label="Filter posts by tag">
+                            <span class="news-sidebar-loading">Loading tags...</span>
+                        </div>
+                    </div>
+
+                    <div class="news-posts-heading">
+                        <p class="toc-heading">All posts</p>
+                        <span id="newsVisibleCount"></span>
+                    </div>
+                    <p class="news-sidebar-loading" id="newsSidebarLoading">Loading posts...</p>
+                    <ul class="toc-list news-post-list" id="newsPostList"></ul>
+                    <p class="news-no-posts" id="newsNoFilteredPosts" hidden>No posts match these tags.</p>
+                </nav>
+            </aside>
+
+            <section class="guide-article-pane news-article-pane" aria-live="polite">
+                <div class="news-status" id="newsLoading">
+                    <p>Loading news...</p>
+                </div>
+
+                <div class="news-status" id="newsEmpty" hidden>
+                    <h2>No news just yet</h2>
+                    <p>Updates from Florin's World will appear here. Check back soon.</p>
+                </div>
+
+                <div class="news-status" id="newsFilterEmpty" hidden>
+                    <span class="news-empty-mark">✳</span>
+                    <h2>No updates in this topic</h2>
+                    <p>There aren't any posts with the selected tags. Clear the filters to see every update.</p>
+                    <button type="button" class="news-clear-filters" id="newsClearFilters">Show all posts
+                        <span>↗</span></button>
+                </div>
+
+                <div class="news-status news-error" id="newsError" hidden>
+                    <h2>News couldn't be loaded</h2>
+                    <p id="newsErrorMessage">There was a problem loading the posts file.</p>
+                </div>
+
+                <article class="guide-category news-article" id="newsArticle" hidden>
+                    <header class="article-header news-article-header">
+                        <div class="news-article-meta-row">
+                            <small id="newsPostMeta">NEWS UPDATE</small>
+                            <span class="news-article-mark" aria-hidden="true">✳</span>
+                        </div>
+                        <h2 id="newsPostTitle"></h2>
+                        <div class="news-post-tags" id="newsPostTags"></div>
+                    </header>
+
+                    <div class="news-post-content" id="newsPostContent"></div>
+
+                    <nav class="guide-pager news-pager" id="newsPager" aria-label="Browse news posts" hidden>
+                        <button type="button" class="pager-btn news-pager-btn" id="newsPrev" disabled>
+                            <small><span aria-hidden="true">←</span> Previous post</small>
+                            <span id="newsPrevTitle">Beginning of news</span>
+                        </button>
+                        <button type="button" class="pager-btn pager-next news-pager-btn" id="newsNext" disabled>
+                            <small><span aria-hidden="true">→</span> Next post</small>
+                            <span id="newsNextTitle">End of news</span>
+                        </button>
+                    </nav>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <script src="./news/js/news.js" defer></script>
+</body>
+
+</html>
